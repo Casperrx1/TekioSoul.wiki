@@ -13,5 +13,6 @@ The navigation tab was changed to be always at the top of the page with rounded 
 **v0.08** - _Added_ Hamburger menu (still need to tool arround), smaller logo when screen size is bellow 1400px(Better logo soon), fade-in to title in banner, new nav bar, Titles for next additions, Better banner title + text, aboutus.html (WIP), WireFrame Index.html in file
 _Deleted_ .banner2, Some @media that were doing nothing, Old nav bar and JS, Old folders/files, rainbowbox, rainbowimg
 _Changed_ banner
-**v0.09** - **WORK IN PROGRESS** _Added_ @media to banner so it scales (including title and text)/ changed the sizing of the title and text, 
+**v0.09** -_Added_ media to banner so it scales (including title and text)/ changed the sizing of the title and text, part of the banner with text now moves down when screen is smaller than 1024px, Join Our Team part at bottom of page (including hover animation and image,
 _Deleted_ Scrapped the slide in that was temp added into "meet the new wave,
+_Changed_ Size of a lot of text, size of logo in footer, footer names
